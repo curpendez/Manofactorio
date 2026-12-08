@@ -4,6 +4,7 @@
 </header>
 <div id="velo" class="velo"></div>
 <nav id="menu" class="menu">
+  <p class="menu-titulo">Menú</p>
   {% for id, texto in [("inicio","Inicio"),("catalogo","Catálogo"),("cotizacion","Cotización"),("novedades","Novedades"),("contacto","Contacto")] %}
   <a href="{{ '/' if id == 'inicio' else '/' ~ id }}" style="--i:{{ loop.index }}"{% if id == pagina %} aria-current="page"{% endif %}>{{ texto }}</a>
   {% endfor %}

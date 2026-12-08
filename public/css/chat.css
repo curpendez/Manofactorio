@@ -1,5 +1,5 @@
 .flotantes{position:fixed;right:16px;bottom:16px;z-index:10;display:flex;gap:10px}
-.redondo{border:0;border-radius:99px;padding:12px 20px;background:var(--a);color:#140500;font:600 .95rem Inter,sans-serif;cursor:pointer;box-shadow:0 8px 24px #0008}
+.redondo{border:0;border-radius:99px;padding:12px 20px;background:var(--a);color:#140500;font:600 .95rem var(--ui);cursor:pointer;box-shadow:0 8px 24px #0008}
 .redondo.wa{background:#25d366}
 .chat{position:fixed;right:16px;bottom:76px;z-index:11;width:min(350px,calc(100vw - 32px));height:min(460px,calc(100dvh - 100px));display:flex;flex-direction:column;background:var(--panel);border:1px solid #ffffff22;border-radius:18px;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(20px);transition:.3s}
 .chat.abierto{opacity:1;visibility:visible;transform:none}
