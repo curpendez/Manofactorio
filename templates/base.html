@@ -12,8 +12,15 @@
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/menu.css">
 <link rel="stylesheet" href="/css/chat.css">
+<link rel="stylesheet" href="/css/tema.css">
+<script>
+  // aplica el tema antes de pintar, para evitar parpadeos
+  let t; try { t = localStorage.getItem('tema'); } catch (_) {}
+  document.documentElement.dataset.tema = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
+</script>
 </head>
 <body>
+<button id="cambiar-tema" class="boton-tema" type="button">Tema</button>
 {% include "componentes/menu.html" %}
 
 <main>

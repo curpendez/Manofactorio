@@ -1,0 +1,9 @@
+:root[data-tema="oscuro"]{--fondo:#17181b;--panel:#24262b;--texto:#eeeff1;--gris:#b4b8c0;--a:#f26a1b;--b:#ff914d;color-scheme:dark}
+[data-tema="oscuro"] :is(article,li,#form,.menu,.chat,.maquina,.hamburguesa,.btn.linea,#form input,#form select,#form textarea,#chat-form input,.opciones button){border-color:#ffffff2b}
+[data-tema="oscuro"] :is(.chat-titulo,.menu-titulo){border-color:#ffffff2b}
+[data-tema="oscuro"] .msg:not(.yo){background:#ffffff14}
+/* el logo y la tuerca siguen en negro, sobre fondo claro */
+[data-tema="oscuro"] .logo img{background:#eeeff1;padding:8px;border-radius:12px}
+[data-tema="oscuro"] .maquina{background:#d4d7dc}
+.boton-tema{position:fixed;top:16px;right:16px;z-index:15;height:48px;padding:0 16px;border-radius:14px;border:1px solid #8886;background:var(--panel);color:var(--texto);font:600 1rem var(--ui);cursor:pointer}
+@media(max-width:520px){header{justify-content:center;padding-top:80px}}
