@@ -1,0 +1,12 @@
+.hamburguesa{position:fixed;top:16px;right:16px;z-index:30;width:48px;height:48px;border-radius:14px;border:1px solid #ffffff22;background:var(--panel);cursor:pointer}
+.hamburguesa span{display:block;width:22px;height:2px;margin:5px auto;background:var(--texto);transition:.3s}
+.menu-abierto .hamburguesa span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-abierto .hamburguesa span:nth-child(2){opacity:0}
+.menu-abierto .hamburguesa span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.velo{position:fixed;inset:0;z-index:19;background:#000a;opacity:0;visibility:hidden;transition:.35s}
+.menu{position:fixed;top:0;right:0;bottom:0;z-index:20;width:min(320px,85vw);padding:96px 32px;background:var(--panel);display:flex;flex-direction:column;gap:22px;transform:translateX(100%);visibility:hidden;transition:transform .4s ease,visibility .4s}
+.menu a{font:700 1.7rem 'Space Grotesk',sans-serif;opacity:0;transform:translateX(30px);transition:.3s}
+.menu a:hover{color:var(--a)}
+.menu-abierto .menu{transform:none;visibility:visible}
+.menu-abierto .menu a{opacity:1;transform:none;transition-delay:calc(var(--i)*70ms)}
+.menu-abierto .velo{opacity:1;visibility:visible}

@@ -1,0 +1,11 @@
+<section id="cotizacion" class="cotizar">
+  <div><h2>Cotiza tu proyecto</h2><p>Cuéntanos qué necesitas.</p><p><a href="mailto:{{ n.correo }}">{{ n.correo }}</a></p></div>
+  <form id="form" data-wa="{{ n.whatsapp }}">
+    <label>Nombre<input name="nombre" required maxlength="80"></label>
+    <label>Teléfono o correo<input name="contacto" required maxlength="120"></label>
+    <label>Servicio<select name="servicio"><option>Impresión 3D</option><option>Corte láser</option><option>Grabado láser</option></select></label>
+    <label>Tu proyecto<textarea name="mensaje" rows="4" required maxlength="1000"></textarea></label>
+    <button class="btn">Enviar solicitud</button>
+    <p id="estado" role="status"></p>
+  </form>
+</section>

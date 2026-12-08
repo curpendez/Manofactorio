@@ -1,0 +1,6 @@
+<section id="novedades">
+  <h2>Novedades</h2>
+  <div class="rejilla">
+    {% for x in novedades %}<article><p class="tag">{{ x.etiqueta }}</p><h3>{{ x.titulo }}</h3><p>{{ x.texto }}</p></article>{% endfor %}
+  </div>
+</section>

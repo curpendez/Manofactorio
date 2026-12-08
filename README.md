@@ -7,7 +7,11 @@ Abre http://127.0.0.1:5000
 
 
 ## Personalizar
-Edita NEGOCIO en app.py (nombre, WhatsApp, correo) y los textos en templates/index.html.
+- Datos del negocio: manofactorio/config.py
+- Catálogo y novedades: manofactorio/contenido.py
+- Textos de cada sección: templates/secciones/
+- Estilos: public/css/
+- Respuestas del asistente: public/js/respuestas.js
 
 ## Publicar en Vercel
 Sube la carpeta a GitHub e impórtala en vercel.com. Vercel detecta Flask.

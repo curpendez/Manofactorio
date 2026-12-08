@@ -1,0 +1,23 @@
+<section id="catalogo">
+  <h2>Catálogo</h2>
+  <div class="rejilla">
+    <article><em>01</em><h3>Impresión 3D</h3><p>Prototipos, repuestos, figuras y maquetas en PLA, PETG o resina.</p></article>
+    <article><em>02</em><h3>Corte láser</h3><p>Cortes precisos en MDF, acrílico, cartón y cuero.</p></article>
+    <article><em>03</em><h3>Grabado láser</h3><p>Personaliza llaveros, placas, trofeos y recuerdos para eventos.</p></article>
+  </div>
+</section>
+
+<section aria-label="Productos">
+  <div class="rejilla">
+    {% for p in catalogo %}<article><em>{{ p.icono }}</em><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></article>{% endfor %}
+  </div>
+</section>
+
+<section id="proceso">
+  <h2>Cómo funciona</h2>
+  <ol class="rejilla">
+    <li><h3>Envías tu idea</h3><p>Un archivo, un boceto o una foto de referencia.</p></li>
+    <li><h3>Cotizamos</h3><p>Te proponemos material, precio y fecha de entrega.</p></li>
+    <li><h3>Fabricamos</h3><p>Producimos la pieza y coordinamos la entrega.</p></li>
+  </ol>
+</section>

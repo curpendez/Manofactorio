@@ -1,0 +1,10 @@
+<div class="flotantes">
+  <a class="redondo wa" href="{{ n.enlace_wa }}" target="_blank" rel="noopener">WhatsApp</a>
+  <button id="abrir-chat" class="redondo" aria-expanded="false" aria-controls="chat">Asistente</button>
+</div>
+<aside id="chat" class="chat" data-wa="{{ n.enlace_wa }}" aria-label="Asistente virtual">
+  <div class="chat-titulo">Asistente de {{ n.nombre }}<button id="cerrar-chat" aria-label="Cerrar">✕</button></div>
+  <div id="mensajes" class="mensajes" aria-live="polite"></div>
+  <div id="opciones" class="opciones"></div>
+  <form id="chat-form"><input id="chat-texto" placeholder="Escribe tu pregunta" aria-label="Tu pregunta" autocomplete="off" maxlength="200"><button>Enviar</button></form>
+</aside>
