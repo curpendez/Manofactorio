@@ -12,15 +12,10 @@
 .menu-abierto .velo{opacity:1;visibility:visible}
 .menu a[aria-current]{color:var(--a)}
 main{min-height:80vh}
-
-/* Computadora: menú fijo a la derecha */
-@media(min-width:900px){
-  body{padding-left:220px}
-  .hamburguesa,.velo{display:none}
-  .menu{width:220px;padding:96px 28px;transform:none;visibility:visible;border-right:1px solid #ffffff14;animation:entrar .5s ease}
-  .menu a{font-size:1.2rem;opacity:1;transform:none}
-  .menu a:hover{transform:translateX(6px)}
-}
-@keyframes entrar{from{transform:translateX(-100%)}}
 .menu{text-align:center}
 .menu-titulo{font:700 .95rem var(--ui);color:var(--b);text-transform:uppercase;letter-spacing:.2em;padding-bottom:14px;border-bottom:1px solid #ffffff22}
+.hamburguesa{width:auto;display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--texto);font:600 1rem var(--ui)}
+.hamburguesa span{width:22px;margin:0}
+.hamburguesa i{display:flex;flex-direction:column;gap:5px}
+.menu{overflow-y:auto}
+@media(max-width:520px){header{justify-content:flex-end}}
