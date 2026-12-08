@@ -1,4 +1,4 @@
-.hamburguesa{position:fixed;top:16px;left:16px;z-index:30;width:48px;height:48px;border-radius:14px;border:1px solid #ffffff22;background:var(--panel);cursor:pointer}
+.hamburguesa{position:fixed;top:16px;left:16px;z-index:30;width:48px;height:48px;border-radius:14px;border:1px solid #00000022;background:var(--panel);cursor:pointer}
 .hamburguesa span{display:block;width:22px;height:2px;margin:5px auto;background:var(--texto);transition:.3s}
 .menu-abierto .hamburguesa span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-abierto .hamburguesa span:nth-child(2){opacity:0}
@@ -13,7 +13,7 @@
 .menu a[aria-current]{color:var(--a)}
 main{min-height:80vh}
 .menu{text-align:center}
-.menu-titulo{font:700 .95rem var(--ui);color:var(--b);text-transform:uppercase;letter-spacing:.2em;padding-bottom:14px;border-bottom:1px solid #ffffff22}
+.menu-titulo{font:700 .95rem var(--ui);color:var(--b);text-transform:uppercase;letter-spacing:.2em;padding-bottom:14px;border-bottom:1px solid #00000022}
 .hamburguesa{width:auto;display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--texto);font:600 1rem var(--ui)}
 .hamburguesa span{width:22px;margin:0}
 .hamburguesa i{display:flex;flex-direction:column;gap:5px}
