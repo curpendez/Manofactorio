@@ -4,7 +4,7 @@ export const RESPUESTAS = [
   { claves: ['3d', 'impres'], texto: 'Hacemos impresión 3D de prototipos, repuestos, figuras y maquetas en PLA, PETG o resina.' },
   { claves: ['laser', 'corte', 'cortar', 'grab'], texto: 'Cortamos y grabamos con láser en materiales como MDF, acrílico, cartón y cuero.' },
   { claves: ['tiempo', 'entrega', 'tarda', 'demora'], texto: 'El tiempo de entrega depende del proyecto. Te lo confirmamos al cotizar.' },
-  { claves: ['donde', 'ubica', 'direccion'], texto: 'Estamos en Managua, Nicaragua. Coordina la entrega por WhatsApp.' },
+  { claves: ['donde', 'ubica', 'direccion'], texto: 'Escríbenos para conocer la ubicación y coordina la entrega por WhatsApp.' },
   { claves: ['hola', 'buenas', 'buenos'], texto: '¡Hola! ¿En qué te puedo ayudar?' },
 ];
 

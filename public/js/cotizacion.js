@@ -1,7 +1,7 @@
 const form = document.getElementById('form');
 const estado = document.getElementById('estado');
 
-form.addEventListener('submit', async (e) => {
+form?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const datos = new FormData(form);
   const texto = `Hola, soy ${datos.get('nombre')} (${datos.get('contacto')}). ` +

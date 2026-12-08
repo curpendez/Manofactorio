@@ -10,3 +10,5 @@
 .menu-abierto .menu{transform:none;visibility:visible}
 .menu-abierto .menu a{opacity:1;transform:none;transition-delay:calc(var(--i)*70ms)}
 .menu-abierto .velo{opacity:1;visibility:visible}
+.menu a[aria-current]{color:var(--a)}
+main{min-height:80vh}

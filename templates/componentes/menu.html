@@ -1,10 +1,10 @@
 <header>
-  <a class="logo" href="#inicio">{{ n.nombre }}<i>.</i></a>
+  <a class="logo" href="/">{{ n.nombre }}<i>.</i></a>
   <button id="abrir-menu" class="hamburguesa" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
 <div id="velo" class="velo"></div>
 <nav id="menu" class="menu">
   {% for id, texto in [("inicio","Inicio"),("catalogo","Catálogo"),("cotizacion","Cotización"),("novedades","Novedades"),("contacto","Contacto")] %}
-  <a href="#{{ id }}" style="--i:{{ loop.index }}">{{ texto }}</a>
+  <a href="{{ '/' if id == 'inicio' else '/' ~ id }}" style="--i:{{ loop.index }}"{% if id == pagina %} aria-current="page"{% endif %}>{{ texto }}</a>
   {% endfor %}
 </nav>

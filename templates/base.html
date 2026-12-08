@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ n.nombre }} | Impresión 3D y corte láser</title>
-<meta name="description" content="Impresión 3D y corte láser a medida en {{ n.ciudad }}.">
+<title>{{ titulo }} | {{ n.nombre }}</title>
+<meta name="description" content="Impresión 3D y corte láser a medida.">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/menu.css">
@@ -14,14 +14,10 @@
 {% include "componentes/menu.html" %}
 
 <main>
-{% include "secciones/inicio.html" %}
-{% include "secciones/catalogo.html" %}
-{% include "secciones/cotizacion.html" %}
-{% include "secciones/novedades.html" %}
-{% include "secciones/contacto.html" %}
+{% block contenido %}{% endblock %}
 </main>
 
-<footer>© {{ n.nombre }} · {{ n.ciudad }}</footer>
+<footer>© {{ n.nombre }}</footer>
 {% include "componentes/chat.html" %}
 <script type="module" src="/js/main.js"></script>
 </body>

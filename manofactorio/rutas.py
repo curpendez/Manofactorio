@@ -7,9 +7,23 @@ from .supabase import guardar_cotizacion
 web = Blueprint("web", __name__)
 
 
+PAGINAS = {"inicio": "Inicio", "catalogo": "Catálogo", "cotizacion": "Cotización",
+           "novedades": "Novedades", "contacto": "Contacto"}
+
+
+def mostrar(pagina):
+    return render_template(f"paginas/{pagina}.html", pagina=pagina, titulo=PAGINAS[pagina],
+                           n=NEGOCIO, catalogo=CATALOGO, novedades=NOVEDADES)
+
+
 @web.get("/")
 def inicio():
-    return render_template("index.html", n=NEGOCIO, catalogo=CATALOGO, novedades=NOVEDADES)
+    return mostrar("inicio")
+
+
+@web.get("/<any(catalogo, cotizacion, novedades, contacto):pagina>")
+def seccion(pagina):
+    return mostrar(pagina)
 
 
 @web.post("/cotizar")
