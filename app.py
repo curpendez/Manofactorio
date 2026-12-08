@@ -8,7 +8,7 @@ app = Flask(__name__, static_folder="public", static_url_path="")
 
 # Cambia estos datos por los del negocio
 NEGOCIO = {
-    "nombre": "FormaLab",
+    "nombre": "Manofactorio",
     "whatsapp": "50500000000",  # código de país + número, sin + ni espacios
     "correo": "hola@ejemplo.com",
     "ciudad": "Managua, Nicaragua",
